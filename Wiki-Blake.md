@@ -1,5 +1,6 @@
 **9/18**
 This week I set up a meeting with the client for Wednesday the 20th. I spent time working on learning more about CSS and some HTML. I then started to try different ideas for the home page.
+*******
 **9/11**
 Team name: The Squirrels      Repo Name: Operation-Squirrel
 
