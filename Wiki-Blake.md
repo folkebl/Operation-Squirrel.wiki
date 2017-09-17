@@ -1,6 +1,10 @@
 **9/18**
-This week I set up a meeting with the client for Wednesday the 20th. I spent time working on learning more about CSS and some HTML. I then started to try different ideas for the home page.
+1. We talked about the project and some of the things it was going to require.
+2. This week we set up a meeting with the client for Wednesday the 20th.
+3. I spent time working on learning more about CSS and some HTML as the project is going to be web based. This week after the meeting I would like to decide what we can each working on in the coming weeks that will suit our interests.
+ 
 *******
+
 **9/11**
 Team name: The Squirrels      Repo Name: Operation-Squirrel
 
