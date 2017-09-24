@@ -1,7 +1,9 @@
 **9/25**
 
 1.Got together and worked through the main page, registration page, and the add an item page.
+
 2.Got a good start on the first several pages of the website and looked into using xampp as the local host for sql and php
+
 3.Spent time working on the homepage and the registration page. looked at how to use xampp to fit our needs. 
 Next week: Get the databases setup and successfully put information in the databases.
 
