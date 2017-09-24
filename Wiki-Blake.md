@@ -1,3 +1,8 @@
+**9/25**
+
+
+*******
+
 **9/18**
 1. We talked about the project and some of the things it was going to require.
 2. This week we set up a meeting with the client for Wednesday the 20th.
