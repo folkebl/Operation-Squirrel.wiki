@@ -1,19 +1,21 @@
 9/25/2017
-The project will be an auctioning software for the Great River Gaming Guild. The goals of this project are to create a web page and database that allows for 3 types of users: Admin, Sellers, and Buyers. It allows items to be entered into the database along with users information. The website must be able to keep track of who is owed money and which buyer owes money. Everything must be able to run smoothly in real time to allow the software to work during a real auction. A bar code scanner must also be able to be used to get information on a product, and must be able to print out personally made barcodes. 
-
-Mark 
-Knapphiede 
-Works daily with Blake for contact
+Team met with the client. Went over all obligations and expectations for the website.  Discussed all goals that must be met this semester and what goals can be set for next semester. Went over design and ideas for website. 
+This week the design was implemented, some starter pages were made such as user registration, sellers page, and index page. Next week a database will be integrated with the information to try trials of the pages and make sure they're interacting correctly with the database. 
 
 Tasks completed personally:
 -Created both personas and worked on the registration page for users. 
-Tasks completed together:
--working with xamp, designing the general website, creating seller item page. 
+
+To do list:
+-make integration between registration page and database. 
+-improve design with text box alignment. 
+-put dummy data into the database to test the registration. 
+
+
 
 
 
 9/18/2017
-I worked on helping Blake set up a meeting time for the client. I started working up possible personas that could be considered for the website/ web program we are creating. I'll continue to develop the personas and define our market so we create a product that fully meets the clients interest. We'll be meeting with the client this Wednesday to get all the details we need. This will allow me to fully develop a grasp on what the client wants, so that Blake and I can start furthering the programming work. 
+Set up a meeting time for the client. Worked on possible personas that could be considered for the website/ web program we are creating. The hope is to continue developing the personas and define the market so a product is created that fully meets the clients interest. The meeting will take place next week to get all the details we need. This will allow me to fully develop a grasp on what the client wants, so that Blake and I can start furthering the programming work. 
 
 
 Week One:
