@@ -1,0 +1,4 @@
+Project Description:
+The project will be an auctioning software for the Great River Gaming Guild. The goals of this project are to create a web page and database that allows for 3 types of users: Admin, Sellers, and Buyers. It allows items to be entered into the database along with users information. The website must be able to keep track of who is owed money and which buyer owes money. Everything must be able to run smoothly in real time to allow the software to work during a real auction. A bar code scanner must also be able to be used to get information on a product, and must be able to print out personally made barcodes.
+
+Mark Keller Knapphiede mkeller@knappheide.com
