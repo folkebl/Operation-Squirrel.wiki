@@ -3,7 +3,12 @@ The project will be an auctioning software for the Great River Gaming Guild. The
 
 Mark 
 Knapphiede 
-Works daily with Blake 
+Works daily with Blake for contact
+
+Tasks completed personally:
+-Created both personas and worked on the registration page for users. 
+Tasks completed together:
+-working with xamp, designing the general website, creating seller item page. 
 
 
 
