@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/31424083/30778574-bbf6eb5c-a09e-11e7-930f-149dc0ccdb06.png) (All images found from https://www.facebook.com/pg/Great-River-Gaming-Guild-251954261497398/photos/)
+![](https://user-images.githubusercontent.com/31424083/30778574-bbf6eb5c-a09e-11e7-930f-149dc0ccdb06.png) 
 
 The first Persona is a middle aged male with ample free time. Income large enough to be able to buy high dollar auction items. He has college education. 
 
