@@ -1,3 +1,8 @@
+**10/2**
+
+Had a meeting and discussed the best way to insert things into the databases and create the database tables. Continued to do research on the best way to insert into the tables and looked into using xampp for the local database and web server.This past week time was spent researching xampp and how to use the software. Next week focus is continuing to insert into the tables and create the tables to hold the users information, and item information. 
+
+*******
 **9/25**
 
 1.Got together and worked through the main page, registration page, and the add an item page.
