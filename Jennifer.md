@@ -1,3 +1,9 @@
+10.2.17
+Had a meeting to discuss database research and use with the website. Discussed how to implement the database into the web page and how each database would interact with each other. Personal tasks assigned include developing the database for user registration. 
+The team has achieved research on inserting data into tables. It also worked on the xxamp server. Personally looking into the user information database was what got done. Figuring out how to input data and connect to the other databases. 
+To do list for the following week includes implementing databases and perfecting the design according to the clients wishes. 
+
+
 9/25/2017
 Team met with the client. Went over all obligations and expectations for the website.  Discussed all goals that must be met this semester and what goals can be set for next semester. Went over design and ideas for website. 
 This week the design was implemented, some starter pages were made such as user registration, sellers page, and index page. Next week a database will be integrated with the information to try trials of the pages and make sure they're interacting correctly with the database. 
