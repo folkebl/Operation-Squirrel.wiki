@@ -1,3 +1,9 @@
+**10/9**
+
+The team had a meeting and discussed the project progression. Discussion was held about the databases and future tools that would be needed to make the project. Some of the tools discussed were xampp, zebra designer, zebra label printer, html, CSS, PHP, and javascript. Personal tasks that were completed were, researching Xampp, researching zebra designer, and working on inserting data on the from the registration page to the database. The Zebra designer is what is used to create the label code that will be then sent to the printer. It allows you to create a label and then once you get the code you can implement variables from PHP. It will then print out what is inside the variable onto the label. This will give the capability to print auction tags and seller/buyer numbers.The team has achieved research over Xampp server, zebra label designer, and zebra label printers. over the next week things that need to be looked at include continuing to work on database implementation, and designing the databases. Over the next week I personally am going to work on database implementation, and look into more functionality that can be implemented with zebra designer.
+
+
+******
 **10/2**
 
 Had a meeting and discussed the best way to insert things into the databases and create the database tables. Continued to do research on the best way to insert into the tables and looked into using xampp for the local database and web server.This past week time was spent researching xampp and how to use the software. Next week focus is continuing to insert into the tables and create the tables to hold the users information, and item information. 
