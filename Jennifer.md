@@ -1,8 +1,14 @@
 10.9.17
 The team held a meeting to further discuss the progression of the project. Discussion was held about furthering database development and research on the tools needed to create the project. Tools such as xampp server, zebra label designer, zebra label printer, and languages such as html, php, css, and javascript. 
+
+
 Personal tasks completed were the research on xampp server. Trouble shooting is still needed as another program on a personal laptop was broadcasting out of port 80, causing problems for half of the team. Xxamp is an apache server you can use off of a personal computer. You can implement database work through this software and connect it to your webpage so you can fully edit your website. 
+
+
 The team has achieved research over Xampp server, zebra label designer, and zebra label printers. Personal achievement has been researching and troubleshooting Xampp server problems as well as brushing up on php. 
 To do list for the following week includes continuing of database implementation, fixing Xampp server issues, and working on growing the pages needed for the website. 
+
+
 10.2.17
 Had a meeting to discuss database research and use with the website. Discussed how to implement the database into the web page and how each database would interact with each other. Personal tasks assigned include developing the database for user registration. 
 The team has achieved research on inserting data into tables. It also worked on the xxamp server. Personally looking into the user information database was what got done. Figuring out how to input data and connect to the other databases. 
