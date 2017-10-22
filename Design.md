@@ -4,6 +4,7 @@ The Homepage will allow the users to reach all of the pages and allow for furthe
 ![](https://user-images.githubusercontent.com/31423914/31857981-22b59aea-b6b2-11e7-9523-ab32936f022c.png)
 ****
 The Registration Page allows the user to enter all of their information. It will allow them to input their first name, last name, phone, and email. It will also include a submit button to enter all of the information into the database.
+
 ![](https://user-images.githubusercontent.com/31423914/31857979-22947c16-b6b2-11e7-96ef-26f375e96985.png)
 ****
 The buyer / seller page will display the users number and prints out the tag with the user’s information. They can they choose to sell items or be done and it will return to the registration age for the next user.
