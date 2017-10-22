@@ -31,3 +31,7 @@ The reports page will give data to the event holders. It will give the number of
 
 ![](https://user-images.githubusercontent.com/31423914/31857982-22c4141c-b6b2-11e7-85ae-8555b2a977a2.png)
 ****
+The Admin page can be reached from the home page. This page allows for user and item data to be changed along with deleting an item or person. This is all needed to ensure that the reports will be accurate and the items all have accurte information. Also the ability to reprint an item or user tag will be located on this page.
+
+![](https://user-images.githubusercontent.com/31423914/31858224-1363717e-b6b8-11e7-8b7c-0f14ee71a7fc.png)
+****
