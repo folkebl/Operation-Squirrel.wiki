@@ -1,3 +1,17 @@
+10.23.17
+The team held a meeting to discuss design process based off of what the client wished. Discussion was held on what pages still need to be completed on the website and what background server-side work still needs to be done. 
+
+Personal tasks completed:
+1. Finished troubleshooting xampp and got it fully functioning
+2. Discussed and looked over design process to ensure it's what the client expects. 
+
+The team has accomplished not only a rough website design but a CSS-styled website already with formal design elements.
+
+To do list for the following week: 
+1. Create a list of web pages missing from our website that we need for full functionality. 
+2. Continue working on remaining web pages that need to be completed.  
+3. Continue working on improving any design elements that could be improved upon.  
+
 10.9.17
 The team held a meeting to further discuss the progression of the project. Discussion was held about furthering database development and research on the tools needed to create the project. Tools such as xampp server, zebra label designer, zebra label printer, and languages such as html, php, css, and javascript. 
 
