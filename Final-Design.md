@@ -31,3 +31,11 @@ The Admin page can be reached from the home page. This page allows for user and 
 
 ![](https://user-images.githubusercontent.com/31423914/31858224-1363717e-b6b8-11e7-8b7c-0f14ee71a7fc.png)
 ****
+This Tag will be printed once the user has registered. It will include their name, Seller Number, And a barcode of their number.This will be used to keep track of who is what number for the user and it will allow the user to buy items in the auction.
+
+![](https://user-images.githubusercontent.com/31423914/32154464-d9276202-bcfe-11e7-9de7-d2b526da7f80.png)
+****
+This tag it the item tag. This will be attached to the item and includes all of the item information so the person announcing the items will have all of the information. It will also give the users a way to learn about the item before the auction begins.
+
+![](https://user-images.githubusercontent.com/31423914/32154470-ec5de030-bcfe-11e7-8a08-622ae798572d.png)
+****
