@@ -35,7 +35,7 @@ This Tag will be printed once the user has registered. It will include their nam
 
 ![](https://user-images.githubusercontent.com/31423914/32154464-d9276202-bcfe-11e7-9de7-d2b526da7f80.png)
 ****
-This tag it the item tag. This will be attached to the item and includes all of the item information so the person announcing the items will have all of the information. It will also give the users a way to learn about the item before the auction begins.
+This tag is the item tag. This will be attached to the item and includes all of the item information so the person announcing the items will have all of the information. It will also give the users a way to learn about the item before the auction begins.
 
 ![](https://user-images.githubusercontent.com/31423914/32154470-ec5de030-bcfe-11e7-8a08-622ae798572d.png)
 ****
