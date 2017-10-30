@@ -1,3 +1,14 @@
+10.30.2017
+The team held a meeting to discuss how to further implement the design process and how to move forward with database server-side work, and label printing. 
+Personal Tasks completed: 
+1. Researched color palettes for the website. 
+2. Worked on creating pages for the web page to function as intended by the client. 
+
+The team has completed working out some of the issues of the design, finding new and innovative ways to take the design above and beyond, and has started working on the label printing function of the project. 
+
+To do list for the following week: 
+1. Continue upgrading the websites design and color scheme so that it has a central theme and look. 
+2. Completing missing web pages on the website so the website functions as intended. 
 10.23.17
 The team held a meeting to discuss design process based off of what the client wished. Discussion was held on what pages still need to be completed on the website and what background server-side work still needs to be done. 
 
