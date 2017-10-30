@@ -40,4 +40,4 @@ This tag is the item tag. This will be attached to the item and includes all of 
 ![](https://user-images.githubusercontent.com/31423914/32154470-ec5de030-bcfe-11e7-8a08-622ae798572d.png)
 ****
 
-To store all of the data 2 databases will be used, Registration and item information.The Registration Database will hold: The Seller ID, First Name, Last Name, Email, Phone number, and a buyer/ seller option. The item information Database will hold:Item number, Seller number, Buyer number, description, item condition, Seller Notes, Starting bid, selling price and charity.
+To store all of the data, 2 databases will be used, Registration and item information.The Registration Database will hold: The Seller ID, First Name, Last Name, Email, Phone number, and a buyer/ seller option. The item information Database will hold:Item number, Seller number, Buyer number, description, item condition, Seller Notes, Starting bid, selling price and charity.
