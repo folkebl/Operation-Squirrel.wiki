@@ -1,4 +1,4 @@
-**10/20**
+**10/30**
 
 The team held a meeting to discuss how to further implement the design process and how to move forward with database server-side work, and label printing. Personal tasks completed were getting a good start on the 2 payment web pages so they can keep track of who needs to get paid and who owes money. Next weeks tasks include finishing up the the 2 web pages so they are fully functional.
 
