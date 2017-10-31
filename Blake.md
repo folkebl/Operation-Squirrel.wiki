@@ -1,3 +1,6 @@
+**10/20**
+
+****
 **10/22**
 
 The team had a meeting and discussed the project progression. Discussion was held about all of the sites pages and what would be submitted for the design assignment. Personal tasks that were completed were being able to input all of the data into the database, and looking how to create a tables to display the information from the database. The team continued to work on the implementation of databases and the use of xampp.  Over the next week things that need to be looked at include continuing to work on database implementation, reading from the databases, and printing the labels.
