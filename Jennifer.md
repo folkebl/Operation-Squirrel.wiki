@@ -1,3 +1,12 @@
+11.6.2017
+The team held a meeting to discuss how to create the final design and to come up with a requirements list. 
+Personal tasks completed:
+1. redesigned the home page and tool bar. 
+2. worked on pages for the website. 
+ The team completed design work and implementation work with the bar code scanner. The team also worked on label printing design. 
+To do list for the following week: 
+1. Finish pages that were assigned. 
+2. Help with label printing and bar code scanning. 
 10.30.2017
 The team held a meeting to discuss how to further implement the design process and how to move forward with database server-side work, and label printing. 
 Personal Tasks completed: 
