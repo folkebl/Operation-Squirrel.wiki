@@ -1,3 +1,8 @@
+**11/6**
+The team had a meeting and discussed the project progression.Discussion was held about ways to improve the design of the application and what needed to be done to get the project done on time. Personal tasks completed were getting the 2 payment pages very close to completion. Finishing these pages will require working with ajax to submit the data. Next weeks tasks include finishing up the 2 payment web pages and starting to look into the label printing process.
+
+****
+
 **10/30**
 
 The team held a meeting to discuss how to further implement the design process and how to move forward with database server-side work, and label printing. Personal tasks completed were getting a good start on the 2 payment web pages so they can keep track of who needs to get paid and who owes money. Next weeks tasks include finishing up the the 2 web pages so they are fully functional.
