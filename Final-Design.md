@@ -1,3 +1,4 @@
+![](https://user-images.githubusercontent.com/31424083/32469875-4ef32a5e-c31a-11e7-93d2-94cc201f425c.PNG)
 ****
 The Registration Page allows the user to enter all of their information. It will allow them to input their first name, last name, phone(optional), and email(optional). It will also include a submit button to enter all of the information into the database. It will then take them to the Buyer / seller page.
 
