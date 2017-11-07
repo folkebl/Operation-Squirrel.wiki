@@ -2,7 +2,7 @@
 ****
 The Registration Page allows the user to enter all of their information. It will allow them to input their first name, last name, phone(optional), and email(optional). It will also include a submit button to enter all of the information into the database. It will then take them to the Buyer / seller page.
 
-![](https://user-images.githubusercontent.com/31423914/31857979-22947c16-b6b2-11e7-96ef-26f375e96985.png)
+![](https://user-images.githubusercontent.com/31423914/32472391-1aee9640-c328-11e7-8b85-49d174a9b50a.png)
 ****
 The buyer / seller page will display the number that the user is assigned and print out the tag with the user’s information. from this page they can they choose to sell items or be done and it will return to the registration page for the next user.
 
