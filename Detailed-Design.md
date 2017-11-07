@@ -6,7 +6,7 @@ The Registration Page allows the user to enter all of their information. It will
 ****
 The buyer / seller page will display the number that the user is assigned and print out the tag with the user’s information. from this page they can they choose to sell items or be done and it will return to the registration page for the next user.
 
-![](https://user-images.githubusercontent.com/31423914/32472420-36854408-c328-11e7-827a-97b744f8682c.png)
+![]()
 ****
 The sell an item page allows the user to enter all of the information about the item. They enter their seller id, description, condition, sellers notes, starting bit and whether the item is for charity. once the done button is clicked it takes them to item tag page and submits the data into the database. 
 
@@ -14,7 +14,7 @@ The sell an item page allows the user to enter all of the information about the 
 ****
 The item tag page will display the item number and prints out the tag with the item information so they can attach it to the item. This will allow all of the information to be with the item and to be read when the item is getting auctioned off. From this page they can they choose to sell items or be done and it will return to the registration age for the next user.
 
-![](https://user-images.githubusercontent.com/31423914/32472429-470b360c-c328-11e7-9abe-2533c28c4b73.png)
+![]()
 ****
 The auction block allows them to keep track of what item was sold to who and for what price. Once the submit button is pressed it will input the data into the database and refresh the page for the next entry.
 
