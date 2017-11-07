@@ -7,3 +7,4 @@
 7. Item description is pulled from bar code scanner. 
 8. Information can be added after the bar code scanning. 
 9. The website is simple for older users. 
+10. The website can print out labels with bar codes. 
