@@ -1,3 +1,9 @@
+**11/13**
+
+The team continued to work on the project and think about ways to better improve the design. Personal tasks completed were learning ajax. This will be used in some areas where forms can't be used to update the data. Next week tasks include finishing up the 2 payment pages and securing access to a label printer and bar code reader so they can be used in the following weeks for testing.
+
+****
+
 **11/6**
 
 The team had a meeting and discussed the project progression.Discussion was held about ways to improve the design of the application and what needed to be done to get the project done on time. Personal tasks completed were getting the 2 payment pages very close to completion. Finishing these pages will require working with ajax to submit the data. Next weeks tasks include finishing up the 2 payment web pages and starting to look into the label printing process.
