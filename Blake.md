@@ -1,6 +1,6 @@
 **11/20**
 
-The team continued to work on the project. Personal tasks completed were working on the pay in and out pages. These are not complete and functional. Ajax was user for all of the database interaction so the page doesn't reload every time a new user is selected in the drop down. This also eliminated the search button as when you click the persons name it then loads the table. 
+The team continued to work on the project. Personal tasks completed were working on the pay in and out pages. These are not complete and functional. Ajax was user for all of the database interaction so the page doesn't reload every time a new user is selected in the drop down. This also eliminated the search button as when you click the persons name it then loads the table. Also was able to secure a label printer and bar code scanner. Next week tasks include working on the label printer and looking into printing the labels.
 
 
 *****
