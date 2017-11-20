@@ -1,3 +1,20 @@
+11.20.17
+The team continued working on getting the logistics and backend of the website working. 
+Personal Tasks completed: 
+1. Brushed up the CSS 
+2. Worked on web pages. 
+To do list for the following week: 
+1. Complete assigned web pages for the website. 
+
+
+11.13.2017
+The team continued to work on the project and think about ways to better improve the design. 
+Personal tasks completed: 
+1. Started working on specific pages for the website. 
+To do list for the following week: 
+1. Brush up CSS 
+2. Complete required pages. 
+
 11.6.2017
 The team held a meeting to discuss how to create the final design and to come up with a requirements list. 
 Personal tasks completed:
