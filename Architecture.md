@@ -11,3 +11,20 @@ The Item Information table stores all of the data about the item. it keeps track
 
 The registration table keeps track of all of the users.
 *****
+
+
+
+URL's
+localhost://Admin.php
+localhost://AuctionBlock.php
+localhost://PayOut.php
+localhost://Payin.php
+localhost://Payoutcomplete.php
+localhost://Registration.php
+localhost://Reports.php
+localhost://SellersPage.php
+localhost://applications.html
+localhost://index.html
+localhost://payincomplete.php
+localhost://payinupdatepayment.php
+localhost://payoutdatepayment.php
