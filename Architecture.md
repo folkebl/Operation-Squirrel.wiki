@@ -11,12 +11,19 @@ Buyer Number, Selling Price - Once the item it bought this column is filled with
 Description, Item Condition, Seller Notes, Starting Bid, Charity - These are all filled in by the seller at the time the item is put into the database.   
 
 
-
 *****
 
 ![](https://user-images.githubusercontent.com/31423914/33047604-4f3f3946-ce1c-11e7-8614-dea1d2befd11.png)
 
-The registration table keeps track of all of the users.
+The registration table keeps track of all of the users. 
+
+Seller Id - This is auto incremented for each user that is registered.      
+First name, Last Name - These are required fields when the user is registered.      
+email, Phone - these are entered when the user registers and they are not required.   
+Buyer/ Seller - This is to determine if the user is just a buyer or seller and buyer.         
+Payment - this is a Boolean value and determines if the user has paid for the items they bought.   
+Payment for items sold - this is a Boolean value and determines if the user has been paid for the items they sold.   
+
 *****
 
 
