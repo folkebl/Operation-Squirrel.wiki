@@ -31,19 +31,19 @@ Payment for items sold - this is a Boolean value and determines if the user has 
 
  # URL's:
 
-localhost://Admin.php
-localhost://AuctionBlock.php
-localhost://PayOut.php
-localhost://Payin.php
-localhost://Payoutcomplete.php
-localhost://Registration.php
-localhost://Reports.php
-localhost://SellersPage.php
-localhost://applications.html
-localhost://index.html
-localhost://payincomplete.php
-localhost://payinupdatepayment.php
-localhost://payoutdatepayment.php
+localhost://Admin.php   
+localhost://AuctionBlock.php   
+localhost://PayOut.php   
+localhost://Payin.php   
+localhost://Payoutcomplete.php   
+localhost://Registration.php   
+localhost://Reports.php   
+localhost://SellersPage.php   
+localhost://applications.html       
+localhost://index.html   
+localhost://payincomplete.php    
+localhost://payinupdatepayment.php    
+localhost://payoutdatepayment.php    
 
 
 **See detailed design for more information**
