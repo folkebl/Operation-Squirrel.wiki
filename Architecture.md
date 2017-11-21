@@ -4,7 +4,14 @@
 
 ![](https://user-images.githubusercontent.com/31423914/33047586-3a7c735c-ce1c-11e7-9699-06efb15605aa.png)
 
-The Item Information table stores all of the data about the item. it keeps track of starting bid and what the final selling price of the item is.
+The Item Information table stores all of the data about the item.
+ItemNumber - the item number is auto incremented for each item that is added to the database.
+Seller Number - This associates the seller with the item.
+Buyer Number, Selling Price - Once the item it bought this column is filled with the buyer number and Selling Price.
+Description, Item Condition, Seller Notes, Starting Bid, Charity - These are all filled in by the seller at the time the item is put into the database.
+
+
+
 *****
 
 ![](https://user-images.githubusercontent.com/31423914/33047604-4f3f3946-ce1c-11e7-8614-dea1d2befd11.png)
