@@ -5,6 +5,7 @@
 ![](https://user-images.githubusercontent.com/31423914/33047586-3a7c735c-ce1c-11e7-9699-06efb15605aa.png)
 
 The Item Information table stores all of the data about the item.   
+   
 ItemNumber - the item number is auto incremented for each item that is added to the database.   
 Seller Number - This associates the seller with the item.   
 Buyer Number, Selling Price - Once the item it bought this column is filled with the buyer number and Selling Price.   
