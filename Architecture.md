@@ -14,7 +14,7 @@ The registration table keeps track of all of the users.
 
 
 
-# # URL's:
+ # URL's:
 
 localhost://Admin.php
 localhost://AuctionBlock.php
@@ -29,3 +29,6 @@ localhost://index.html
 localhost://payincomplete.php
 localhost://payinupdatepayment.php
 localhost://payoutdatepayment.php
+
+
+**See detailed design for more information**
