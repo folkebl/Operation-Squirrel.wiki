@@ -1,3 +1,9 @@
+**11/27**
+
+The team worked on separate parts of the project and continued to make progress. Personal tasks completed was working on the making of labels for the item and the printers with the zebra designer and the printer. Both of the labels have been created and print out of the printer once the user submits the data for an item or for registration. It displays all of the information on the tag and it will be necessary to keep track of all of the items. Next weeks task include cleaning up some of the pages and making sure everything works right for the Week 10 project demo.
+
+*****
+
 **11/20**
 
 The team continued to work on the project. Personal tasks completed were working on the pay in and out pages. These are not complete and functional. Ajax was user for all of the database interaction so the page doesn't reload every time a new user is selected in the drop down. This also eliminated the search button as when you click the persons name it then loads the table. Also was able to secure a label printer and bar code scanner. Next week tasks include working on the label printer and looking into printing the labels.
