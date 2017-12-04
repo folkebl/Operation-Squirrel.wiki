@@ -1,3 +1,9 @@
+**12/4**
+
+The team worked on separate parts of the project and continued to make progress. Personal tasks completed was arraging files into folders so it was more organized. This included changing URL's so the project would still work. Another task completed was changing the payin page so it would better show the fee for each item and then display the total at the bottom. Tested the the project for the demo using the label printer, router, and laptop. Over the break tasks include working on the the final pages (admin, reports, singforitems page).
+
+*****
+
 **11/27**
 
 The team worked on separate parts of the project and continued to make progress. Personal tasks completed was working on the making of labels for the item and the printers with the zebra designer and the printer. Both of the labels have been created and print out of the printer once the user submits the data for an item or for registration. It displays all of the information on the tag and it will be necessary to keep track of all of the items. Next weeks task include cleaning up some of the pages and making sure everything works right for the Week 10 project demo.
