@@ -1,4 +1,5 @@
 **1/23**
+
 The team worked on separate parts of the project and continued to make progress. Personal task completed was looking into using jquery data table plugin for the admin page. This would help as it would allows the admin to search for a user/item and then edit the data. Next week the team is going to keep working on the project and personally going to keep looking into the data tales and work to get it implemented.
 
 *****
