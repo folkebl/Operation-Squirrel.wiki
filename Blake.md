@@ -1,5 +1,8 @@
 **1/23**
 The team worked on separate parts of the project and continued to make progress. Personal task completed was looking into using jquery data table plugin for the admin page. This would help as it would allows the admin to search for a user/item and then edit the data. Next week the team is going to keep working on the project and personally going to keep looking into the data tales and work to get it implemented.
+
+*****
+
 **12/4**
 
 The team worked on separate parts of the project and continued to make progress. Personal tasks completed was arraging files into folders so it was more organized. This included changing URL's so the project would still work. Another task completed was changing the payin page so it would better show the fee for each item and then display the total at the bottom. Tested the the project for the demo using the label printer, router, and laptop. Over the break tasks include working on the the final pages (admin, reports, singforitems page).
