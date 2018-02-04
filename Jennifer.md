@@ -1,3 +1,12 @@
+2.3.18
+The team worked to finish up all loose ends of the project, creating all smaller pages/tasks to make a robust program. 
+Personal Tasks completed:
+1.Worked on the reports page so that client can view all of the information processed during the auction. 
+2. Looked over CSS file from last semester to make sure everything was still interacting well with it. 
+To do list for following week:
+1.Finish up all loose ends
+2. Continue debugging any problems with the software. 
+
 11.20.17
 The team continued working on getting the logistics and backend of the website working. 
 Personal Tasks completed: 
