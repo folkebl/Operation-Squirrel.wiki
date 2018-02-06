@@ -1,3 +1,17 @@
+**2/6**
+
+The team worked on separate parts of the project and great progress was made. Personal task completed was finishing the majority of the admin page. This was one of the more difficult pages as it included using data tables along with different Jquery Ui elements that needed to be learned. This will allow the user the ability to edit any of the data that was entered wrong for a user or an item. Next week the team is going to continue working on the reports page and the admin page. In the following weeks the ability to reprint a tag needs to be implemented on the admin page and the next steps for the project need to be discussed by the team.
+
+
+******
+
+**1/30**
+
+The team worked on separate parts of the project and continued to make progress. Personal task completed was working on the admin page. Progress was made and implementation of the jquery data table was used. This will greatly help the users as they can search the data and sort the data in the table. Next week the team is going to continue to keep working on the project and make progress. Personally plan on trying to finish the admin page so it is at least functional.
+
+
+*****
+
 **1/23**
 
 The team worked on separate parts of the project and continued to make progress. Personal task completed was looking into using jquery data table plugin for the admin page. This would help as it would allows the admin to search for a user/item and then edit the data. Next week the team is going to keep working on the project and personally going to keep looking into the data tales and work to get it implemented.
