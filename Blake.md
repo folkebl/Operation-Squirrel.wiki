@@ -1,3 +1,16 @@
+**2/20**
+
+The team worked on separate parts of the project and great progress was made. Personal task completed was working on client requests. Things the client requested: Ability to delete all of the data in the database, change starting bit to opening bid, Change the pay in/out table to show description of the item, ability to delete a user and item, having the date on all tags, and print out a receipt once paid. Most of these were complete and work on the date on the labels and deleting users will continue next week.  Once that is done we are going to test the project.
+
+*****
+
+**2/13**
+
+The team worked on separate parts of the project and great progress was made. Personal task completed was getting the beta version of the project into the hands of the client. He had several requests which included: the ability to reprint tags, and having input validation, having the seller name auto filled after they have just registered. This was completed along working on the flow of the pages so the user will have the ability to sell items after registering. Next week the team is going to keep working on getting the reports page done and continue to check in with the client for requests.
+
+
+*****
+
 **2/6**
 
 The team worked on separate parts of the project and great progress was made. Personal task completed was finishing the majority of the admin page. This was one of the more difficult pages as it included using data tables along with different Jquery Ui elements that needed to be learned. This will allow the user the ability to edit any of the data that was entered wrong for a user or an item. Next week the team is going to continue working on the reports page and the admin page. In the following weeks the ability to reprint a tag needs to be implemented on the admin page and the next steps for the project need to be discussed by the team.
