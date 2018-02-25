@@ -6,7 +6,7 @@
 * Go back to the main window of XAMPP. Activate the Apache server and MySQL. Click on the MySQL admin button. This will take you to phpmyadmin. Once in here, copy and paste the script “TABLES” into the box to create the necessary tables. 
 * Go to the explorer and click on the file labeled “index.php” from here you can navigate the website fully. 
 # Section II- Navigating the Website Functions- Auction Page
-	* Once you navigate to any of the following pages, the tab in the upper left corner will change to a “home button” that can be used to return to the main page.
+ Once you navigate to any of the following pages, the tab in the upper left corner will change to a “home button” that can be used to return to the main page.
 * Registration
 * Fill in fields to register a user
 * There is exception handling to make sure all fields are filled out properly. 
