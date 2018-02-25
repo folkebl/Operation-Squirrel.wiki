@@ -2,7 +2,7 @@
 * Download all files off of the github library under Operation Squirrel. 
 * Download a localhost server (XAMPP recommended) 
 * Once this software is downloaded, click on the explorer icon located along the right side. 
-* Put all of the files into the htdocs folder like so:
+* Put all of the files into the htdocs folder like so:![](https://user-images.githubusercontent.com/31424083/36645191-9f183d5a-1a2a-11e8-88b7-d65086eefb4a.PNG)
 * Go back to the main window of XAMPP. Activate the Apache server and MySQL. Click on the MySQL admin button. This will take you to phpmyadmin. Once in here, copy and paste the script “TABLES” into the box to create the necessary tables. 
 * Go to the explorer and click on the file labeled “index.php” from here you can navigate the website fully. 
 # Section II- Navigating the Website Functions- Auction Page
