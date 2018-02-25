@@ -1,3 +1,12 @@
+2.20.18
+Each part of the group worked separately on their own tasks.
+Personal Tasks completed:
+* Worked on the reports page and database integration
+
+To do list: 
+* Finish finalizing reports page
+* Go through all web pages and ensure everything is working for user testing
+* Create User Manual
 2.3.18
 The team worked to finish up all loose ends of the project, creating all smaller pages/tasks to make a robust program. 
 Personal Tasks completed:
