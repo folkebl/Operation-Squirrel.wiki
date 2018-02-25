@@ -39,7 +39,7 @@
 
 
 # Section III- Navigating the Website Functions- Admin Page
-	There are three tabs on the admin page that can be used. Clicking on each one of them will result in the following results. 
+There are three tabs on the admin page that can be used. Clicking on each one of them will result in the following results. 
 # Users
 * Displays all of the information on the users from the database.  Including their ID number, first name, last name, email, phone number, paid for items bought, and paid for items sold. 
 # Items
