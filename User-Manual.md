@@ -39,10 +39,14 @@
 
 
 # Section III- Navigating the Website Functions- Admin Page
-There are three tabs on the admin page that can be used. Clicking on each one of them will result in the following results. 
+There are five tabs on the admin page that can be used. Clicking on each one of them will result in the following results. 
 # Users
 * Displays all of the information on the users from the database.  Including their ID number, first name, last name, email, phone number, paid for items bought, and paid for items sold. 
 # Items
 * Displays all of the information on the items from the database. Including Item number, name of seller, name of buyer, description, item condition, seller notes, opening bid, selling price, and if it was for charity. 
 # Database
-* Includes a button that will delete all the data from the databases. This is used in the case that the auction is completed and the data needs to be wiped for future use. A pop-up will display a warning message to make sure they want this action to be taken. This should only ever be pressed if the user is absolutely sure they want ALL of the data deleted. 
+* Includes a button that will delete all the data from the databases. This is used in the case that the auction is completed and the data needs to be wiped for future use. A pop-up will display a warning message to make sure they want this action to be taken. This should only ever be pressed if the user is absolutely sure they want ALL of the data deleted.
+# Deleted User
+* Displays all of the users that have been deleted and gives an option to make them active again.
+# Deleted Item
+* Displays all of the Items that have been deleted and gives an option to make them active again.
