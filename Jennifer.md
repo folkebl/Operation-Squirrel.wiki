@@ -1,3 +1,11 @@
+3.6.18
+Each part of the group worked separately on their own individual tasks assigned. 
+Personal tasks completed:
+* Worked on reports page
+* Looked into changing toolbar CSS
+To do list:
+* Finish reports page
+* Fix the toolbar issue- make the text more visible somehow.  
 2.20.18
 Each part of the group worked separately on their own tasks.
 Personal Tasks completed:
