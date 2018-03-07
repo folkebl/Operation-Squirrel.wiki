@@ -1,3 +1,15 @@
+**3/6**
+
+Personal task completed was working with the client to meet his expectations and working client requests. Things the client requested: change to just say buyer on tag,number field can't go below 0, try to see if the numbers could be x.xx, add an * next to the charity items on the receipts, item bar code smaller and make sure it is right. These will all need to be looked at in the following weeks to see if they can be resolved.
+
+*****
+
+**2/27**
+
+Personal task completed was working with the client to meet his expectations and working client requests, finished up a redesign for all of the labels so the data could be seen clearly with the date at the bottom. Another thing added was the receipts for when the user pays/is paid. This created a label based on what they bough with the total at the bottom.Once that is done we are going to test the project and give it back to the client for future requests.
+
+*****
+
 **2/20**
 
 The team worked on separate parts of the project and great progress was made. Personal task completed was working on client requests. Things the client requested: Ability to delete all of the data in the database, change starting bit to opening bid, Change the pay in/out table to show description of the item, ability to delete a user and item, having the date on all tags, and print out a receipt once paid. Most of these were complete and work on the date on the labels and deleting users will continue next week.  Once that is done we are going to test the project.
