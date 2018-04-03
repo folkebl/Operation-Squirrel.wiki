@@ -1,3 +1,9 @@
+**4/3**
+
+Personal task completed was working with the client to meet his expectations and working client requests. Things the client requested: worked on making the labels cleaner and making them clearer. Also worked on adding a user login for the admin page. next week the focus will be fixing the bugs and possibly working on the reports page.
+
+*****
+
 **3/6**
 
 Personal task completed was working with the client to meet his expectations and working client requests. Things the client requested: change to just say buyer on tag,number field can't go below 0, try to see if the numbers could be x.xx, add an * next to the charity items on the receipts, item bar code smaller and make sure it is right. These will all need to be looked at in the following weeks to see if they can be resolved.
