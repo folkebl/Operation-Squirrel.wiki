@@ -1,3 +1,9 @@
+**4/10**
+
+Personal task completed was working with the client to meet his expectations and working client requests. Also finished the reports page and fixed the CSS as many people had mentioned in the testing. Next week the focus will be fixing the bugs and finishing touches.
+
+*****
+
 **4/3**
 
 Personal task completed was working with the client to meet his expectations and working client requests. Things the client requested: worked on making the labels cleaner and making them clearer. Also worked on adding a user login for the admin page. next week the focus will be fixing the bugs and possibly working on the reports page.
