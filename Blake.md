@@ -1,3 +1,9 @@
+**4/24**
+
+Personal task completed was working with the client to meet his expectations and working client requests. Discussed the project with the client and made sure it met all expectations. The client did a test of the entire system with the gaming group and some minor changes were needed. Those included changing the label design and naming things differently. Overall the project turned out to be exactly what the client wanted and all of the requirements were met. He is happy with the system and is looking forward to putting it to great use. 
+
+*****
+
 **4/10**
 
 Personal task completed was working with the client to meet his expectations and working client requests. Also finished the reports page and fixed the CSS as many people had mentioned in the testing. Next week the focus will be fixing the bugs and finishing touches.
