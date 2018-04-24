@@ -1,3 +1,13 @@
+4.24.18
+
+Each part of the group worked seperately on their own individual tasks. \
+Personal Tasks completed:
+* Worked on capstone website
+* Worked on capstone video
+
+To do list:
+Project is completed
+
 3.6.18
 Each part of the group worked separately on their own individual tasks assigned. 
 Personal tasks completed:
